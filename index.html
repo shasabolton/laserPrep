@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- 
+      This is an HTML comment
+      You can write text in a comment and the content won't be visible in the page
+    -->
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="https://glitch.com/favicon.ico" />
+
+    <!--
+      This is the page head - it contains info the browser uses
+      Like the title, which appears on the browser tab but not inside the page
+      Further down you'll see the content that displays in the page
+    -->
+    <title>Laser Prep</title>
+
+    <!-- The website stylesheet -->
+    <link rel="stylesheet" href="/style.css" />
+
+    <!-- The website JavaScript file -->
+    <script src="/script.js" defer></script>
+    <script src="/utilityFunctions.js" defer></script>
+    <script src="/jszip.js" defer></script>
+  </head>
+  <body>
+    <input type="file" name="inputfile" id="inputfile"><br>    
+    <p>
+      input
+    </p>
+    <textarea id = "textAreaInput"></textarea>
+    <br>
+    
+    <button id = "extractButton" onclick = "aiToPathsArray()">
+       extract
+    </button>
+    <p>
+      paths array
+    </p>
+    <textarea id = "textAreaPathsArray"></textarea>
+    <br>
+    
+    <div id="optionsDiv">
+      Thicknesses
+      <input id = "thicknessesInput" type="text">
+      Offsets
+      <input id = "offsetsInput" type="text">
+      File types
+      <input id = "fileTypesInput" type="text">
+      
+    </div>
+
+    <button id = "scaleOffsetConvertButton" onclick = "scaleOffsetConvertClicked()">
+       scale Offset Convert
+    </button>
+    <br>
+    
+  
+    <p>ai</p><textarea id = "textAreaAi"></textarea><br>
+    <p>dxf</p><textarea id = "textAreaDxf"></textarea><br>
+    <p>svg</p><textarea id = "textAreaSvg"></textarea><br>
+    <p>svg viewer</p>
+    
+    <button id = "downloadButton" onclick = "download()">
+       download
+    </button>
+    
+    <button id = "downloadZippedButton" onclick = "downloadZippedOutputs()">
+       download zipped
+    </button>
+    
+    <input id = "zoomSlider" type = "range" min="0.1" max="10" step="0.1" value = "1">
+    <div id = "svgFilesDiv"></div>
+    <div id = "svgViewerDiv"></div>
+    
+     
+  </body>
+</html>
